@@ -52,6 +52,7 @@
                 { "PackageIdentifier": "Valve.SteamCMD" },
                 { "PackageIdentifier": "VideoLAN.VLC" },
                 { "PackageIdentifier": "WinSCP.WinSCP" },
+                { "PackageIdentifier": "MartiCliment.UniGetUI" },
                 { "PackageIdentifier": "rocksdanister.LivelyWallpaper" }
             ],
             "SourceDetails": {
@@ -63,3 +64,4 @@
         }
     ]
 }
+
